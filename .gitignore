@@ -1,0 +1,37 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# virtual env
+venv/
+.venv/
+env/
+
+# editor
+.vscode/
+.idea/
+
+# secrets
+.env
+secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+
+# outputs 
+logs/
+*.log
+output/
+outputs/
+results/
+downloads/
+screenshots/
+data/raw/
+data/output/
+
+# OS junk
+.DS_Store
+Thumbs.db
+saved_searches/
